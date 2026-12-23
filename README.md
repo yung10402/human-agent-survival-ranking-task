@@ -1,10 +1,10 @@
-# Human–Agent Survival Ranking Task
+# 🌙 Human–Agent Survival Ranking Task
 
-What happens when every teammate knows something the others don’t? In this English-language demo, your team has crash-landed on the sunlit side of the Moon, about 120 km from base. You have enough oxygen and water. Your task is to rank six other supplies for the journey.
+Your team has crash-landed on the sunlit side of the Moon, about 120 km from base. You have enough oxygen and water. Your task is to rank six other supplies for the journey.
 
 ## 🔬 The experiment behind the demo
 
-This interface is adapted from a graduate research study on how people use information shared in team conversations. Forty participants completed a **2 × 2 within-subjects experiment**: each participant experienced both interfaces in both team compositions.
+Each participant used both interfaces in both team compositions.
 
 | Design factor | Condition 1 | Condition 2 |
 | --- | --- | --- |
@@ -24,8 +24,6 @@ Participants ranked six supplies in each of four settings. The **Moon** scenario
 
 The Moon task used a **hidden-profile design**. Its 36 facts were divided evenly among three teammates: each received 12 facts, two per item. Each teammate’s starting ranking reflected only the information available to that role. Discussion gave participants a chance to discover benefits or limitations they could not see on their own.
 
-The study examined task understanding, team performance, similarity between final rankings, and participants’ experience of collaboration.
-
 ## 💬 What changes between interfaces?
 
 | Chat only | Chat with a shared display |
@@ -41,4 +39,4 @@ The study examined task understanding, team performance, similarity between fina
 
 ## 📦 Scope of this release
 
-This standalone version preserves the Moon scenario’s item assignments, role-specific starting rankings, and benefit, limitation, and other-information labels in English. The two demo teammates use scripted replies, and participant responses are not saved. The original study also included live LLM responses, a human moderator workflow, additional scenarios, and post-task measures. Those components are not included here.
+The two demo teammates use scripted replies. The demo runs locally and does not save responses.
