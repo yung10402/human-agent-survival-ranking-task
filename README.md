@@ -1,4 +1,4 @@
-# 🌙 Human–Agent Survival Ranking Task
+# Human–Agent Survival Ranking Task
 
 What happens when every teammate knows something the others don’t? In this English-language demo, your team has crash-landed on the sunlit side of the Moon, about 120 km from base. You have enough oxygen and water. Your task is to rank six other supplies for the journey.
 
