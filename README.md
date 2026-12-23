@@ -6,10 +6,21 @@ What happens when every teammate knows something the others don’t? In this Eng
 
 This interface is adapted from a graduate research study on how people use information shared in team conversations. Forty participants completed a **2 × 2 within-subjects experiment**: each participant experienced both interfaces in both team compositions.
 
-| Design factor | Conditions in the study |
+| Design factor | Condition 1 | Condition 2 |
+| --- | --- | --- |
+| Interface | Chat only | Chat with a shared display |
+| Team composition | One participant and two agents | One participant, one human teammate, and one agent |
+
+### Survival scenarios
+
+Participants ranked six supplies in each of four settings. The **Moon** scenario is available in this browser demo.
+
+| Scenario | Team objective |
 | --- | --- |
-| Interface | Chat only · Chat with a shared display |
-| Team composition | One participant and two agents · One participant, one human teammate, and one agent |
+| 🌙 Moon | After a crash landing, reach a base about 120 km away. |
+| 🏜️ Desert | After a vehicle breakdown, walk 6 km to a rendezvous point. |
+| 🏔️ Snowy mountains | After a vehicle breakdown, reach a shelter 4 km away on foot. |
+| 🌊 Adrift at sea | After a coastal research vessel breaks down, travel 2 km from an emergency platform to meet rescuers. |
 
 The Moon task used a **hidden-profile design**. Its 36 facts were divided evenly among three teammates: each received 12 facts, two per item. Each teammate’s starting ranking reflected only the information available to that role. Discussion gave participants a chance to discover benefits or limitations they could not see on their own.
 
